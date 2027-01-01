@@ -8,7 +8,7 @@
 // 可选：Node 后端模式时改填 apiBase（后端完整地址，必须 https），supabase 两项留空。
 // 三项全留空 = 纯静态降级模式：只能单人练习对电脑，教师数据存在浏览器本地。
 window.__WORDCHAIN_CONFIG__ = {
-  supabaseUrl: "https://yakbptfbhrconkcrutbm.supabase.co",
-  supabaseAnonKey: "sb_publishable_fiq38TFv-XGU9Q4nEZyKRQ_Zbyc5WRG",
+  supabaseUrl: "",
+  supabaseAnonKey: "",
   apiBase: "",
 };
