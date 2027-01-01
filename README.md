@@ -184,3 +184,4 @@ Dockerfile / docker-compose.yml / .env.example
 dist/                      已构建的前端静态文件（可直接静态部署）
 data/                      Node 后端数据目录（db.json，运行时生成）
 ```
+
